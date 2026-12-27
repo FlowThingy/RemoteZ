@@ -1,4 +1,4 @@
-<p align="center"><img src="logo.png" alt="RemoteZ logo" width="240"></p>
+<p align="center"><img src="rz-banner.gif" alt="RemoteZ banner" width="240"></p>
 
 # RemoteZ
 
