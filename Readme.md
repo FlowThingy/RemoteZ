@@ -13,6 +13,17 @@ This repository distributes the app only (APK). **RemoteZ is not open source.**
 - Keyboard for typing on the TV
 - Wi-Fi scan for your TV
 
+## Pick a TV. Take control.
+
+Your TVs are saved in one place. Tap the one you want and the remote opens,
+ready for volume, navigation and your favourite apps.
+
+<p align="center">
+  <img src="RZ_remote_horizontal_small.gif"
+       alt="RemoteZ moving from the saved TV list to the remote screen"
+       width="100%">
+</p>
+
 ## Requirements
 - Android 9 or newer
 - Sony Google TV or Android TV with IP control (LG and other brands are not supported yet)
