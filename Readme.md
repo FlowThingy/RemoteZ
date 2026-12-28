@@ -21,7 +21,7 @@ ready for volume, navigation and your favourite apps.
 <p align="center">
   <img src="RZ_remote_horizontal_small.gif"
        alt="RemoteZ moving from the saved TV list to the remote screen"
-       width="50%">
+       width="80%">
 </p>
 
 ## Requirements
